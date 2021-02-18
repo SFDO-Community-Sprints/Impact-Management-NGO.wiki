@@ -3,7 +3,7 @@
 The Impact Management for NGOs project aims to build a community-driven, open-source, lightweight Salesforce app to help small-to-medium sized NGOs begin tracking, measuring, and reporting on the impact of their activities on individuals, families, and communities. The resulting application will provide extension functionality to other SFDO products such as Program Management Module and Outbound Funds Module, enabling standardized program outcomes and impact data for both.
 
 ## Getting Started
-Meet the project leaders (TBD)
+Meet the project leaders (TBD)   
 Working in source control (TBD)  
 Metecho (TBD)  
 CumulusCI (TBD)
