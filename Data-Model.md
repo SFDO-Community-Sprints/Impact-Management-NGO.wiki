@@ -6,4 +6,4 @@ Draft Data Model
 
 Draft Data Model with PMM and Use Case
 
-(add image here)
+![Draft Data Model with PMM and Use Case](https://user-images.githubusercontent.com/63937108/108399167-75077200-71df-11eb-8dba-684b62be0d56.png)
