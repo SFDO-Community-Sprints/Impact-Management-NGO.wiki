@@ -5,7 +5,7 @@ The Impact Management for NGOs project aims to build a community-driven, open-so
 ## Getting Started
 Meet the project leaders (TBD)   
 Working in source control (TBD)  
-[Metecho page](https://metecho.herokuapp.com/projects/impact-management-ngo) 
+[Metecho](https://metecho.herokuapp.com/projects/impact-management-ngo)  
 CumulusCI (TBD)
 
 ## Working Together
